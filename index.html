@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content" />
+    <title>TERMINAL.sh: o shell mais sagaz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="crt" id="crt">
+      <header class="bar">
+        <span class="bar__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="bar__title" id="barTitle">colega@sagaz: ~</span>
+        <button class="bar__btn" id="soundBtn" type="button" aria-pressed="true" title="Som">🔊</button>
+      </header>
+
+      <main class="term" id="term">
+        <div class="out" id="out" role="log" aria-live="polite" aria-label="Saída do terminal"></div>
+        <form class="line" id="form" autocomplete="off">
+          <label class="prompt" id="prompt" for="cmd"></label>
+          <input class="cmd" id="cmd" type="text" autocomplete="off" data-lpignore="true" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="send" aria-label="Digite um comando" />
+        </form>
+      </main>
+
+      <nav class="chips" id="chips" aria-label="Comandos sugeridos"></nav>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
